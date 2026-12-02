@@ -1,16 +1,11 @@
 # AWS - Site Estático na VPC | AV3
 
-Trabalho acadêmico de Cloud Computing de Efraim, com execução em **26/11/2026** e fechamento da documentação e governança em **27/11/2026**, na região AWS **us-east-1**.
+Entrega da AV3 de Cloud Computing
 
 ## Entrega
 
-- [Relatório de execução e evidências - PDF, 51 páginas](Laboratorio_AWS/Relatorio_AV3.pdf)
-- [Respostas - 31 questões e 2 reflexões, PDF, 10 páginas](Laboratorio_AWS/Respostas_AV3.pdf)
-- [Pacote completo para download](Laboratorio_AWS_entrega.zip)
-- [80 capturas originais e logs dos testes](Laboratorio_AWS/evidencias/)
-- [Manifesto dos arquivos e hashes SHA256](Laboratorio_AWS/MANIFESTO_ENTREGA.json)
-
-Também estão disponíveis as versões HTML do [relatório](Laboratorio_AWS/Relatorio_AV3.html) e das [respostas](Laboratorio_AWS/Respostas_AV3.html), para abrir localmente após baixar o projeto.
+- [Relatório com prints e explicações curtas dos esperimentos 2, 3 e 4]
+- [Respostas às questões de fixação]
 
 ## Arquitetura e experimentos
 
@@ -33,15 +28,4 @@ O Budget mensal `AV3-Site-VPC-US2`, de **US$ 2**, foi criado após a limpeza, co
 
 A fatura consultada em **27/11/2026 às 00:43:15 BRT** mostrava cerca de **US$ 1,51** nos grupos de uso observados, compensados por créditos, e **US$ 0,00 de total estimado**. O status era pendente e os dados eram parciais. A estimativa base separada de US$ 1,99 considera a duração da stack e não representa uma fatura final.
 
-## Arquivos
 
-| Pasta | Conteúdo |
-|---|---|
-| [`Laboratorio_AWS/site/`](Laboratorio_AWS/site/) | Arquivos originais do site |
-| [`Laboratorio_AWS/experimentos/`](Laboratorio_AWS/experimentos/) | Versão 2 e materiais dos experimentos |
-| [`Laboratorio_AWS/infra/`](Laboratorio_AWS/infra/) | Template e registros da infraestrutura |
-| [`Laboratorio_AWS/politicas/`](Laboratorio_AWS/politicas/) | Políticas IAM usadas na preparação |
-| [`Laboratorio_AWS/evidencias/`](Laboratorio_AWS/evidencias/) | Capturas numeradas de 01 a 80 e logs |
-| [`Laboratorio_AWS/registro/`](Laboratorio_AWS/registro/) | Dados consolidados, custos e verificações |
-
-O pacote publicado preserva os identificadores históricos da AWS e as evidências de faturamento do trabalho. Não contém arquivos de credenciais, chaves privadas ou tokens de autenticação.
